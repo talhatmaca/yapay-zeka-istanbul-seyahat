@@ -56,3 +56,31 @@ Yapay zekâ tarafından sunulan tahmini fiyatlar kesin fiyat olarak kabul edilme
 ## 7. Genel Değerlendirme
 
 Deneyler tamamlandıktan sonra ChatGPT ve Gemini'nin sonuçları karşılaştırılacak, hangi aracın seyahat planlama konusunda daha başarılı olduğu elde edilen bulgulara göre değerlendirilecektir.
+## Deney Sonuçları ve Karşılaştırma
+
+
+### 1. İlk Prompt ve Geliştirilmiş Prompt Karşılaştırması
+
+| Kriter | İlk Prompt | Geliştirilmiş Prompt |
+|---|---|---|
+| Detay seviyesi | Genel gezi planı oluşturdu. | Günlere ve saatlere ayrılmış ayrıntılı plan oluşturdu. |
+| Tarihî bilgiler | Temel bilgiler sundu. | Tarihî yerleri daha ayrıntılı açıkladı. |
+| Ulaşım | Genel ulaşım önerileri verdi. | Ulaşım seçeneklerini ve tahmini ücretleri belirtti. |
+| Bütçe | Genel bütçe dağılımı yaptı. | Harcamaları kategorilere ayırarak tablo oluşturdu. |
+| Doğruluk kontrolü | Fiyatların kontrol edilmesi gerekiyordu. | Güncel olmayan fiyatların tahmin olduğunu belirtti. |
+
+### 2. ChatGPT ve Gemini Karşılaştırması
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Planlama | Günlük gezi programı oluşturdu. | Günlük ve saatlik gezi programı oluşturdu. |
+| Tarihî açıklamalar | Kısa ve anlaşılır bilgiler verdi. | Daha ayrıntılı tarihî açıklamalar sundu. |
+| Bütçe | Bütçe tablosu hazırladı. | Ayrıntılı bütçe tablosu hazırladı. |
+| Ulaşım | Genel ulaşım önerileri sundu. | Ulaşım seçeneklerini daha ayrıntılı açıkladı. |
+| Kullanım kolaylığı | Sade ve anlaşılırdı. | Daha kapsamlı ve ayrıntılıydı. |
+
+### 3. Genel Değerlendirme
+
+Geliştirilmiş promptların daha ayrıntılı, düzenli ve amaca uygun sonuçlar oluşturduğu görüldü. Her iki yapay zekâ aracı da seyahat planlamasında yardımcı oldu. Ancak verilen fiyatların ve ziyaret saatlerinin resmî kaynaklardan kontrol edilmesi gerektiği anlaşıldı.
+
+**Sonuç:** Promptun açık, ayrıntılı ve belirli kurallara sahip olması yapay zekâdan alınan cevabın kalitesini artırmaktadır.
