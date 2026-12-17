@@ -1,43 +1,46 @@
-# Proje Sonucu ve Öğrenci Değerlendirmesi
+# Proje Sonuç Raporu
 
-## 1. Projenin Genel Sonucu
+## Projenin Amacı
 
-Bu projede üretken yapay zekâ araçları kullanılarak iki kişilik, üç günlük ve 20.000 TL bütçeli İstanbul kültür ve tarih gezisi planlanması amaçlanmıştır.
+Bu projede yapay zekâ araçları kullanılarak iki kişilik, 20.000 TL bütçeli, 3 gün 2 gece süren İstanbul kültür ve tarih gezisi planlanmıştır.
 
-Proje kapsamında seyahat rotası, konaklama, ulaşım, yemek ve bütçe planlaması gibi konular ele alınmıştır.
+## Kullanılan Yapay Zekâ Araçları
 
-## 2. Yapay Zekânın Avantajları
+- ChatGPT
+- Google Gemini
 
-- Kısa sürede seyahat planı oluşturabilmesi.
-- Farklı gezi rotaları önerebilmesi.
-- Bütçe dağılımı konusunda yardımcı olması.
-- Kullanıcının isteklerine göre kişiselleştirilmiş öneriler sunması.
-- Planlama sürecinde zaman kazandırması.
+## Elde Edilen Sonuçlar
 
-## 3. Yapay Zekânın Sınırlılıkları
+İlk prompt ile genel bir gezi planı elde edilmiştir. Geliştirilmiş prompt kullanıldığında ise günlük programlar, saatler, tarihî açıklamalar, ulaşım seçenekleri ve bütçe tablosu daha ayrıntılı hazırlanmıştır.
 
-- Güncel olmayan fiyatlar verebilmesi.
-- Bazı mekânların çalışma saatlerini yanlış aktarabilmesi.
-- Ulaşım ve konaklama bilgilerinde hatalar yapabilmesi.
-- Önerilen bütçenin gerçek seyahat koşullarında yeterli olmayabilmesi.
-- Verilen bilgilerin ayrıca kontrol edilmesi gerekmesi.
+İki yapay zekâ aracının cevapları karşılaştırılmış ve her ikisinin de seyahat planlamasında faydalı olduğu görülmüştür.
 
-## 4. Çalışma Sürecinde Karşılaşılan Sorunlar
+## Yapay Zekânın Avantajları
 
-Proje hazırlanırken seyahat bütçesinin farklı harcama kalemlerine dağıtılması ve gezi rotalarının düzenlenmesi önemli konular olmuştur.
+- Kısa sürede plan oluşturması.
+- Farklı gezi alternatifleri sunması.
+- Bütçe hesaplamasına yardımcı olması.
+- Tarihî yerler hakkında bilgi vermesi.
+- Zaman kazandırması.
 
-Ayrıca yapay zekâ araçlarının verdiği bilgilerin güncelliği ve doğruluğunun kontrol edilmesi gerektiği görülmüştür.
+## Karşılaşılan Sorunlar ve Sınırlılıklar
 
-## 5. Genel Değerlendirmem
+- Fiyatlar her zaman güncel olmayabilir.
+- Müze giriş ücretleri değişebilir.
+- Ziyaret saatleri kontrol edilmelidir.
+- Yapay zekâ bazen doğrulanmamış bilgiler verebilir.
+- Hazırlanan planın gerçek seyahat koşullarına göre düzenlenmesi gerekir.
 
-Bu proje sayesinde üretken yapay zekâ araçlarının günlük hayatta karşılaşılabilecek planlama problemlerinde nasıl kullanılabileceğini öğrendim.
+## Doğruluk Kontrolü
 
-Özellikle doğru ve ayrıntılı prompt hazırlamanın yapay zekâdan alınan cevapların kalitesini etkilediğini gördüm.
+Gezi planında belirtilen fiyatların, ulaşım ücretlerinin ve müze saatlerinin resmî kaynaklardan kontrol edilmesi gerektiği belirlenmiştir. Bu nedenle bütçe rakamları kesin fiyat değil, tahmini değerlerdir.
 
-Yapay zekânın planlama sürecini kolaylaştırdığını ancak her verdiği bilginin doğrudan doğru kabul edilmemesi gerektiğini düşünüyorum.
+## Kişisel Değerlendirme
 
-ChatGPT ve Google Gemini araçlarının karşılaştırılması sonucunda seyahat planlama konusunda hangi aracın daha başarılı olduğu değerlendirilecektir.
+Bu proje sayesinde prompt yazmanın yapay zekâdan alınan sonuçları nasıl etkilediğini öğrendim. Daha açık ve ayrıntılı talimatlar verdiğimizde daha kullanışlı sonuçlar elde ettik.
 
-## 6. Sonuç
+ChatGPT ve Gemini araçlarını karşılaştırarak aynı görevin farklı yapay zekâ araçlarında farklı sonuçlar verebildiğini gözlemledim.
 
-Üretken yapay zekâ araçları seyahat planlamasında zaman kazandıran ve farklı alternatifler sunan yardımcı araçlardır. Ancak güvenilir bir seyahat planı oluşturabilmek için elde edilen bilgilerin güncel kaynaklardan doğrulanması gerekmektedir.
+## Genel Sonuç
+
+Yapay zekâ seyahat planlamasında etkili bir yardımcıdır. Ancak elde edilen bilgilerin doğruluğu kontrol edilmeli ve son karar kullanıcı tarafından verilmelidir.
